@@ -1,0 +1,20 @@
+type: hyperskill
+title: Classification of Handwritten Digits
+language: English
+summary: "<p>In this project, you are going to explore the main classification algorithms\
+  \ and learn how to find and train the best possible model for the classification\
+  \ of handwritten digits. You will need to process a dataset that includes images\
+  \ of handwritten numbers from 0 to 9. The ultimate goal is to train the model to\
+  \ identify a digit on the picture. Sounds interesting? Let's dive into it!</p>"
+programming_language: Python
+programming_language_version: 3.10
+environment: unittest
+content:
+  - Classification of Handwritten Digits
+additional_files:
+  - name: .idea/inspectionProfiles/profiles_settings.xml
+    visible: true
+  - name: requirements.txt
+    visible: true
+mode: Study
+yaml_version: 5

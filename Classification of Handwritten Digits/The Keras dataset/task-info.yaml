@@ -1,0 +1,17 @@
+type: edu
+files:
+  - name: test/__init__.py
+    learner_created: false
+  - name: test/tests.py
+    learner_created: false
+  - name: analysis.py
+    visible: true
+    learner_created: false
+  - name: tests.py
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/205/stages/1022/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sat, 02 May 2026 15:33:06 UTC"
+record: -1
